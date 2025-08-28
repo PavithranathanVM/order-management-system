@@ -10,7 +10,7 @@ public class OrderServiceApplication {
 
 		SpringApplication.run(OrderServiceApplication.class, args);
 
-		System.out.println("Hello");
+		System.out.println("Hello Dev feature");
 	}
 
 }
